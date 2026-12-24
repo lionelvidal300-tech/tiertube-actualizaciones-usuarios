@@ -18,8 +18,9 @@ PACKAGE = "ar.creativerevveal.tiertube.usuario"
 REPO = "lionelvidal300-tech/tiertube-actualizaciones-usuarios"
 CHANNEL = f"https://raw.githubusercontent.com/{REPO}/main/"
 DOWNLOADS = "https://lionelvidal300-tech.github.io/tiertube-actualizaciones-usuarios/"
-# Certificate of the existing public installation. Change after testing key migration.
-SIGNER = "3b5293a805ab9c0ed4263a0ab2d357a39212c9aa131690fdce4afae4dd34926b"
+CATALOG = "user-android-alpha.json"
+# Certificate shared by the public Alpha installations.
+SIGNER = "4b51885fd89b2dfc5e7ada6ab111e73bad68567ccda452326d52faedcaa106ef"
 
 VT_API = "https://www.virustotal.com/api/v3"
 APPEAL = "https://support.google.com/googleplay/android-developer/contact/protectappeals"
@@ -31,10 +32,10 @@ class RejectRedirects(HTTPRedirectHandler):
 
 
 def verify_apk(build_tools):
-    catalog = json.loads(Path("user-android.json").read_text(encoding="utf-8"))
+    catalog = json.loads(Path(CATALOG).read_text(encoding="utf-8"))
     version = catalog["versionName"]
     code = catalog["versionCode"]
-    if not re.fullmatch(r"[a-zA-Z0-9]+(?:\.[a-zA-Z0-9]+)+", version):
+    if not re.fullmatch(r"a(?:\.\d+){2,3}\.alpha", version):
         raise ValueError("La versión del catálogo tiene un formato inesperado.")
     if catalog["package"] != PACKAGE or type(code) is not int or code <= 0:
         raise ValueError("El paquete o código de versión del catálogo es inválido.")
