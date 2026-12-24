@@ -12,6 +12,14 @@ TierTube reúne búsqueda, reproducción, descargas autorizadas y listas locales
 
 En esta versión, **Instagram** abre el perfil de soporte y **Correo** prepara un mensaje a `vidalnelson2026@gmail.com`. Android también comprueba que el nombre de versión del APK coincida con el catálogo antes de instalarlo.
 
+## Android a.0.6.8.beta · en preparación
+
+La próxima versión de Android incorpora la entrada animada de TierTube y Creative Revveal, con el fondo de Higgsfield, el porcentaje de carga y un fundido al abrir la biblioteca. La interfaz incluye AMOLED, navegación desde el menú hamburguesa, listas y favoritos, y reproductor con portada, cola y minirreproductor.
+
+En el perfil Smart se pueden descargar tres archivos en paralelo. Después de un corte, TierTube vuelve a poner la tarea en espera y retoma desde el punto guardado cuando el servidor admite la reanudación. Las pausas manuales se retoman desde sus controles.
+
+La tabla de descargas sigue indicando las versiones públicas disponibles. La instalación encima de una versión anterior requiere el APK oficial firmado de la edición Usuarios.
+
 ## Instalar y actualizar
 
 - **Android.** Si ya tenés la edición de usuario, instalá el APK encima de la versión anterior para conservar los datos.
